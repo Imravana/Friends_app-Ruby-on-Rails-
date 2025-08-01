@@ -1,0 +1,13 @@
+
+<%= render @friend %>
+<style>
+  .buttons-container {
+  display: flex;
+  gap: 10px; /* Optional: Add spacing between buttons if needed */
+}
+</style>
+<div class="buttons-container">
+  <%= link_to "Edit this friend", edit_friend_path(@friend), class:"btn btn-primary" %> |
+  <%= link_to "Back to friends", friends_path, class:"btn btn-primary" %> |
+  <%= button_to "Destroy this friend", @friend, method: :delete, class:"btn btn-primary" %>
+</div><br>
