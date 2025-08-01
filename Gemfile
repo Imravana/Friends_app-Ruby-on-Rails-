@@ -5,7 +5,7 @@ gem "sprockets-rails"
 gem "sqlite3", ">= 1.4"
 gem "puma", ">= 5.0"
 gem 'importmap-rails', '2.1.0'
-gem 'turbo-rails', '2.0.11'
+gem 'turbo-rails', '2.0.16'
 gem 'stimulus-rails', '1.3.4'
 gem "jbuilder"
 # gem "redis", ">= 4.0.1"
