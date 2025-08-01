@@ -12,7 +12,7 @@ gem "jbuilder"
 
 gem 'devise', '~> 4.9', '>= 4.9.4'
 gem 'rdoc', '6.10.0'
-gem 'psych', '5.2.2'
+gem 'psych', '5.2.6'
 
 # Use Kredis to get higher-level data types in Redis [https://github.com/rails/kredis]
 # gem "kredis"
